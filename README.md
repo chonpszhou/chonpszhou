@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" width="100%" alt="Paddy 周鹏"/>
+  <img src="banner.svg" width="100%" alt="Paddy"/>
 </p>
 
 <p align="center">
