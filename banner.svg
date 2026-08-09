@@ -38,5 +38,5 @@
 
   <rect x="300" y="88" width="600" height="164" rx="34" fill="#ffffff" fill-opacity="0.55" stroke="#ffffff" stroke-opacity="0.85" stroke-width="1.5"/>
   <text x="600" y="156" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="52" font-weight="800" text-anchor="middle" fill="url(#gradText)">👋 嗨，我是 Paddy</text>
-  <text x="600" y="212" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="25" font-weight="500" text-anchor="middle" fill="#475569">周鹏 · 把生活过得热气腾腾 · 组局达人 · 全栈工程师</text>
+  <text x="600" y="212" font-family="-apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="25" font-weight="500" text-anchor="middle" fill="#475569">把生活过得热气腾腾 · 组局达人 · 全栈工程师</text>
 </svg>

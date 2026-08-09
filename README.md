@@ -49,8 +49,10 @@
 ### 📊 GitHub 数据
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=chonpszhou&show_icons=true&theme=vue&hide_title=true&locale=cn" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chonpszhou&layout=compact&theme=vue&locale=cn" alt="Top Langs"/>
+  <img src="https://img.shields.io/github/followers/chonpszhou?style=for-the-badge&label=Followers&color=0EA5E9" alt="Followers"/>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fchonpszhou&query=public_repos&label=Public%20Repos&color=34D399" alt="Public Repos"/>
+  <img src="https://img.shields.io/github/stars/chonpszhou/paddy-helper?style=for-the-badge&label=Paddy小助手%20%E2%AD%90&color=07C160" alt="Paddy小助手 Stars"/>
+  <img src="https://img.shields.io/github/stars/chonpszhou/cnki-research-helper?style=for-the-badge&label=CNKI%E5%B7%A5%E5%85%B7%20%E2%AD%90&color=F59E0B" alt="CNKI Stars"/>
 </p>
 
 ---
