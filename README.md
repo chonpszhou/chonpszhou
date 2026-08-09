@@ -50,7 +50,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/chonpszhou?style=for-the-badge&label=Followers&color=0EA5E9" alt="Followers"/>
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fchonpszhou&query=public_repos&label=Public%20Repos&color=34D399" alt="Public Repos"/>
+  <img src="https://img.shields.io/github/last-commit/chonpszhou/paddy-helper?style=for-the-badge&label=Last%20Commit&color=34D399" alt="Last Commit"/>
   <img src="https://img.shields.io/github/stars/chonpszhou/paddy-helper?style=for-the-badge&label=Paddy%20%E2%AD%90&color=07C160" alt="Paddy Stars"/>
   <img src="https://img.shields.io/github/stars/chonpszhou/cnki-research-helper?style=for-the-badge&label=CNKI%20%E2%AD%90&color=F59E0B" alt="CNKI Stars"/>
 </p>
