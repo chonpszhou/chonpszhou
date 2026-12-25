@@ -1,70 +1,88 @@
 <p align="center">
-  <img src="banner.svg" width="100%" alt="Paddy"/>
+  <img src="banner.svg" width="100%" alt="Paddy Zhou"/>
 </p>
 
 <p align="center">
-  <a href="https://github.com/chonpszhou/paddy-helper"><img src="https://img.shields.io/badge/微信小程序-聚会组织-07C160" alt="微信小程序"/></a>
-  <a href="https://github.com/chonpszhou/paddy-helper"><img src="https://img.shields.io/badge/云开发-全栈-0EA5E9" alt="云开发"/></a>
-  <a href="https://github.com/chonpszhou/workbuddy-chatcut-mcp"><img src="https://img.shields.io/badge/MCP-工具链-8B5CF6" alt="MCP"/></a>
-  <a href="https://github.com/chonpszhou/cnki-research-helper"><img src="https://img.shields.io/badge/Python-自动化-F59E0B" alt="Python"/></a>
+  <a href="https://github.com/chonpszhou/xingchen-quant-os"><img src="https://img.shields.io/badge/Data%20Engineer-Pipelines%20%26%20Data%20Quality-0EA5E9" alt="Data Engineer"/></a>
+  <a href="https://github.com/chonpszhou/xingchen-quant-os"><img src="https://img.shields.io/badge/Python-3.12-3776AB" alt="Python"/></a>
+  <a href="https://github.com/chonpszhou/cnki-research-helper"><img src="https://img.shields.io/badge/REST%20API-FastAPI-009688" alt="FastAPI"/></a>
+  <a href="https://github.com/chonpszhou/workbuddy-chatcut-mcp"><img src="https://img.shields.io/badge/MCP-OAuth2%20%2B%20PKCE-8B5CF6" alt="MCP"/></a>
+  <a href="https://img.shields.io/badge/English-README-lightgrey" alt="English"/>
 </p>
 
 ---
 
-### 🧑‍💻 关于我
+### 👋 Hi, I'm Paddy
 
-你好，我是 **Paddy**，坐标北京，一个喜欢把日子过得热气腾腾的工程师。
+**Data engineer based in Beijing.** I build the pipelines that turn messy operational evidence into validated, auditable records — and I write the tooling that runs them.
 
-周末的我：🍲 在家组局做饭 · ⛺ 露营徒步 · 🚴 城市骑行 · 🎨 看展 · 🎲 剧本杀/狼人杀 · ✈️ 说走就走的旅行。
+Day job: **Project Manager, Carbon Asset Management at CHN ENERGY** — carbon accounting, China ETS compliance and data governance for group subsidiaries across power, coal, chemicals and transport.
 
-代码里的我：用微信云开发做全栈小程序，用 Python 写自动化工具，最近在研究 MCP 与 AI Agent。
+Off-hours: 🍲 cooking for friends · ⛺ hiking · 🚴 city cycling · 🎨 exhibitions · 🎲 board games · ✈️ trips that start on a whim.
 
 ---
 
-### 🚀 我的项目
+### 🛠 Selected work
 
-| 项目 | 一句话简介 | 亮点 |
+| Project | What it is | Highlights |
 | --- | --- | --- |
-| [**Paddy小助手**](https://github.com/chonpszhou/paddy-helper) | 和朋友们组织周末聚会的一站式微信小程序 | 聚餐/户外/团体/旅行全流程筹备，私房菜彩蛋 🍲 |
-| [**cnki-research-helper**](https://github.com/chonpszhou/cnki-research-helper) | 知网论文批量下载助手 | Chrome 自动化 + PDF 公开直链 |
-| [**workbuddy-chatcut-mcp**](https://github.com/chonpszhou/workbuddy-chatcut-mcp) | WorkBuddy 接入 ChatCut 的 MCP 方案 | OAuth 授权 + 配置模板 + 操作手册 |
-| [**chatcut-by-openclaw**](https://github.com/chonpszhou/chatcut-by-openclaw) | 用 OpenClaw 操作 ChatCut 的教程库 | 53 个 MCP 工具 + 8 个实战示例 |
-| [**banana-slides**](https://github.com/chonpszhou/banana-slides) | AI 原生 PPT 生成应用 | 一句话/大纲自动生成可编辑 PPT |
+| [**xingchen-quant-os**](https://github.com/chonpszhou/xingchen-quant-os) | Multi-market research and paper-trading platform | Data layer with automatic source fallback across six markets, SQLite trade ledger, walk-forward backtests gated on out-of-sample results, launchd / Docker scheduling, zero-JS dashboard |
+| [**cnki-research-helper**](https://github.com/chonpszhou/cnki-research-helper) | Batch research-paper ingestion service | Chrome DevTools Protocol proxy → FastAPI REST service (13★); search, metadata extraction and PDF retrieval over HTTP |
+| [**ordos-coal-platform**](https://github.com/chonpszhou/ordos-coal-platform) | Data architecture for a coal trading & decision platform | Minimal field dictionary, raw / canonical / persistent zones, immutable computation snapshots, field-level authorisation with audit trail, environment isolation |
+| [**workbuddy-chatcut-mcp**](https://github.com/chonpszhou/workbuddy-chatcut-mcp) | MCP integration with OAuth2 + PKCE | Credential and config templates, operation manual, CI secret scanning so no token reaches git |
+| [**chatcut-by-openclaw**](https://github.com/chonpszhou/chatcut-by-openclaw) | Tutorial library for driving an MCP video editor | 53 tools documented, 8 worked examples, 6 write-ups |
+| [**paddy-helper**](https://github.com/chonpszhou/paddy-helper) | WeChat mini program for organising group events | Full stack on WeChat Cloud (cloud functions + database + storage), shipped end to end |
 
 ---
 
-### 🛠 技术栈
+### 📌 Data engineering highlights
+
+- **Evidence ingestion at scale** — built the pipeline behind an annual carbon inventory: 42 document types, a three-tier matcher (reference table → equipment-ID path routing → type fallback), 786 of 890 inventory rows written automatically, and the 104 rows with no matching evidence routed to a remediation list instead of being dropped.
+- **Multi-source reconciliation** — four source systems (progress sheet, travel detail, expense ledger, general ledger) across four accounting definitions; one command reproduces the published table row for row (799/799).
+- **Contracts before code** — field definitions that carry source id, authorisation reference, raw value with unit, delivery basis, event time vs ingestion time, revision number and data status; original values are never overwritten, standardised values live beside them.
+- **Traceable by construction** — every reported figure resolves to a source record → immutable snapshot → calculation rule; missing values, outliers and comparability are gated by rule, not by hope.
+- **Shipped and scheduled** — FastAPI services, REST endpoints, SQLite ledgers, launchd / Docker cron schedules, Git versioning, CI secret scanning.
+
+---
+
+### 🧰 Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/微信小程序-原生-07C160" alt="微信小程序"/>
-  <img src="https://img.shields.io/badge/云开发-云函数/云数据库-0EA5E9" alt="云开发"/>
-  <img src="https://img.shields.io/badge/Python-自动化-3776AB" alt="Python"/>
-  <img src="https://img.shields.io/badge/JavaScript-TypeScript-F7DF1E" alt="JS/TS"/>
-  <img src="https://img.shields.io/badge/MCP-Agent工具链-8B5CF6" alt="MCP"/>
-  <img src="https://img.shields.io/badge/AI-大模型应用-EC4899" alt="AI"/>
+  <img src="https://img.shields.io/badge/Python-3.12-3776AB" alt="Python"/>
+  <img src="https://img.shields.io/badge/SQL-SQLite%20%2F%20PostgreSQL-4479A1" alt="SQL"/>
+  <img src="https://img.shields.io/badge/FastAPI-REST%20API-009688" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Docker-compose%20%2F%20cron-2496ED" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Node.js-CDP%20proxy-339933" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/MCP-Model%20Context%20Protocol-8B5CF6" alt="MCP"/>
+  <img src="https://img.shields.io/badge/Git-versioning-F05032" alt="Git"/>
+  <img src="https://img.shields.io/badge/WeChat%20Cloud-miniprogram-07C160" alt="WeChat Cloud"/>
 </p>
+
+**Domain:** carbon accounting and inventory · China ETS compliance · allowances and CCER · coal, power and emissions data semantics
 
 ---
 
-### 📊 GitHub 数据
+### 📊 GitHub
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/chonpszhou?style=for-the-badge&label=Followers&color=0EA5E9" alt="Followers"/>
-  <img src="https://img.shields.io/github/last-commit/chonpszhou/paddy-helper?style=for-the-badge&label=Last%20Commit&color=34D399" alt="Last Commit"/>
-  <img src="https://img.shields.io/github/stars/chonpszhou/paddy-helper?style=for-the-badge&label=Paddy%20%E2%AD%90&color=07C160" alt="Paddy Stars"/>
-  <img src="https://img.shields.io/github/stars/chonpszhou/cnki-research-helper?style=for-the-badge&label=CNKI%20%E2%AD%90&color=F59E0B" alt="CNKI Stars"/>
+  <img src="https://img.shields.io/github/last-commit/chonpszhou/xingchen-quant-os?style=for-the-badge&label=Last%20Commit&color=34D399" alt="Last Commit"/>
+  <img src="https://img.shields.io/github/stars/chonpszhou/cnki-research-helper?style=for-the-badge&label=cnki-research-helper%20%E2%AD%90&color=F59E0B" alt="Stars"/>
+  <img src="https://img.shields.io/github/stars/chonpszhou/xingchen-quant-os?style=for-the-badge&label=xingchen-quant-os%20%E2%AD%90&color=7C3AED" alt="Stars"/>
 </p>
 
 ---
 
-### 🌐 我在网上
+### 🌐 Elsewhere
 
-- 🍲 [Paddy小助手 · 官网](https://chonpszhou.github.io/paddy-helper/) — 极光玻璃拟态动效落地页
-- 💬 微信小程序搜索「Paddy小助手」可以直接体验
-- 📮 欢迎交流开源与组局心得
+- 💼 [LinkedIn](https://linkedin.com/in/paddyzhou) — professional profile
+- 📮 Resume available on request
+- 🌐 [Paddy Helper site](https://chonpszhou.github.io/paddy-helper/) — landing page for the mini program
 
 ---
 
 <p align="center">
-  <b>把每个周末，过得热气腾腾 🔥</b>
+
+English · <a href="./README.zh.md">中文</a>
+
 </p>
